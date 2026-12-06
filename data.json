@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-06T07:09:44+09:00",
+  "generated_at": "2026-12-07T07:09:33+09:00",
   "period_label": "直近7日間（GA4/Instagram） / 今月・先月比較（Shopify・店舗） / 直近14日間（LINE）",
   "ga4": {
-    "activeUsers": 73,
-    "screenPageViews": 221,
-    "sessions": 95,
+    "activeUsers": 77,
+    "screenPageViews": 235,
+    "sessions": 99,
     "events": {
-      "view_item": 49,
-      "form_start": 15,
-      "add_to_cart": 0,
-      "begin_checkout": 0,
+      "view_item": 50,
+      "form_start": 19,
+      "add_to_cart": 1,
+      "begin_checkout": 1,
       "purchase": 0
     },
     "cvr_pct": 0.0,
     "channels": {
-      "Direct": 48,
-      "Organic Social": 24,
-      "Organic Search": 19,
+      "Direct": 45,
+      "Organic Social": 28,
+      "Organic Search": 23,
       "Cross-network": 2,
       "AI Assistant": 1,
-      "Organic Video": 1
+      "Unassigned": 1
     },
-    "note": "GA4 Data API（Composio google_analytics）で直近7日間を取得: 2026-12-06"
+    "note": "GA4 Data API（Composio google_analytics）で直近7日間を取得: 2026-12-07"
   },
   "shopify": {
     "current_month_label": "2026年12月",
@@ -64,6 +64,12 @@
         {
           "day": 6,
           "date": "2026-12-06",
+          "orders": 0,
+          "gross_sales": 0
+        },
+        {
+          "day": 7,
+          "date": "2026-12-07",
           "orders": 0,
           "gross_sales": 0
         }
@@ -261,7 +267,7 @@
       "orders": 0
     },
     "top_products": [],
-    "note": "Shopify MCP（ShopifyQL）で集計。gross_salesは値引き・返品・送料・税を含まない商品売上。今月は12/6時点で注文0件: 2026-12-06"
+    "note": "Shopify MCP（ShopifyQL）で集計。gross_salesは値引き・返品・送料・税を含まない商品売上。今月は12/7時点で注文0件: 2026-12-07"
   },
   "store": {
     "current_month_label": "2026年12月",
@@ -281,8 +287,8 @@
     "grand_total_current_month": 0,
     "grand_total_previous_month": 88099,
     "source": "店舗・イベント: Citson_マスター（Googleスプレッドシート）「月次売上サマリ」タブ／EC: Shopifyライブ集計",
-    "last_updated": "2026-12-06",
-    "note": "当月分未反映（経理待ち）: 2026-12-06。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 クルーネックPO＋キャップ 税抜／イベントなし。出どころ：運営チャット11/30まとめ・営業報告。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
+    "last_updated": "2026-12-07",
+    "note": "当月分未反映（経理待ち）: 2026-12-07。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 坂口様 クルーネックPO＋キャップ 税抜／イベントなし。出どころ：運営チャット11/30まとめ・営業報告。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
   },
   "referrals": {
     "monthly": [
@@ -324,7 +330,7 @@
       }
     ],
     "source": "Citson_マスター（Googleスプレッドシート）「月次売上サマリ」タブ（鹿島様紹介合計・七戸様紹介合計列）",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "note": "Citson_マスター「月次売上サマリ」より月キーでupsert"
   },
   "kgi": {
@@ -384,13 +390,13 @@
   },
   "instagram": {
     "username": "citsongolf.official",
-    "followers_count": 2218,
+    "followers_count": 2217,
     "media_count": 124,
     "recent_media": [
       {
         "date": "2026-12-05",
         "type": "CAROUSEL_ALBUM",
-        "likes": 4,
+        "likes": 7,
         "comments": 0,
         "caption": "ロイヤルの、1点。IZREELを代表する、ビッグロゴのフラッ"
       },
@@ -411,7 +417,7 @@
       {
         "date": "2026-11-28",
         "type": "CAROUSEL_ALBUM",
-        "likes": 10,
+        "likes": 11,
         "comments": 0,
         "caption": "1枚で、スタイルが決まる。軽さとストレッチ性を兼ね揃えたダン"
       },
@@ -423,7 +429,7 @@
         "caption": "気温で選ぶ、冬の防寒小物。15℃〜11℃は、朝夕の冷え対策。"
       }
     ],
-    "note": "Instagram Graph API（Composio instagram / citsongolf.official）で取得: 2026-12-06"
+    "note": "Instagram Graph API（Composio instagram / citsongolf.official）で取得: 2026-12-07"
   },
   "line": {
     "source": "L Message（エルメ）",
