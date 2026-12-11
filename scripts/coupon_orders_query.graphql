@@ -1,0 +1,22 @@
+# Shopify Admin GraphQL：コード経由のEC注文の集計用（scripts/build_coupon_orders.py の入力）
+# 1回目の呼び出しで orders を全ページ（after で）取得し、discountNodes も取得する
+{
+  orders(first: 100, sortKey: CREATED_AT, reverse: true, query: "created_at:>=2026-10-30") {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      name createdAt discountCodes
+      totalPriceSet { shopMoney { amount } }
+      subtotalPriceSet { shopMoney { amount } }
+      totalDiscountsSet { shopMoney { amount } }
+      totalTaxSet { shopMoney { amount } }
+      lineItems(first: 10) { nodes { title variantTitle quantity } }
+      customerJourneySummary {
+        daysToConversion momentsCount { count }
+        lastVisit { landingPage source sourceType utmParameters { source medium campaign } }
+      }
+    }
+  }
+  discountNodes(first: 100) {
+    nodes { discount { __typename ... on DiscountCodeBasic { title status createdAt asyncUsageCount codes(first: 5) { nodes { code } } } } }
+  }
+}

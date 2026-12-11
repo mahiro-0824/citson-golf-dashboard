@@ -82,6 +82,16 @@
 <p class="desc" style="margin:18px 0 6px;">報告履歴</p>
 <div id="yoichiReports"></div>
 </section>
+<section id="coupon-section">
+<h2>印刷した券（コード）経由のEC注文 <span class="badge snapshot">Shopify・毎日更新</span></h2>
+<p class="desc" id="coupon-desc">読み込み中…</p>
+<div class="cards" id="coupon-cards"></div>
+<p class="desc" style="margin:18px 0 6px;">コードが使われた注文（新しい順）</p>
+<div id="couponOrders"></div>
+<p class="desc" style="margin:18px 0 6px;">配った券の使用状況</p>
+<div id="couponIssued"></div>
+</section>
+
 <section>
     <h2>四半期KGI進捗（店舗＋EC＋イベント合算） <span class="badge snapshot" id="kgi-badge-live">計画ベース</span></h2>
     <p class="desc" id="kgi-desc"></p>
@@ -574,6 +584,40 @@ async function loadYoichi() {
   }).render(document.getElementById("yoichiReports"));
 }
 loadYoichi();
+
+async function loadCoupons() {
+  const desc = document.getElementById("coupon-desc");
+  let c;
+  try {
+    const res = await fetch("./coupon_orders.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    c = await res.json();
+  } catch (e) {
+    desc.textContent = "コード経由の注文データを読み込めませんでした（" + e.message + "）";
+    return;
+  }
+  desc.textContent = "集計 " + c.generated_at.slice(0, 16).replace("T", " ") + "（" + c.since + "以降の注文）。" +
+    "券を見たお客様は検索やURL直打ちで来るため、Shopifyの分類ではGoogle・directに混ざります。ここでは使われた割引コードで流入を判定しています。";
+  const cards = Object.entries(c.summary || {}).map(([ch, s]) => [
+    ch,
+    (s.used || 0) + " / " + (s.issued || 0) + "枚 使用",
+    "EC注文 " + s.orders + "件・売上 " + fmtYen(s.paid_excl_tax) + "（税抜・送料込）・割引 " + fmtYen(s.discount)
+  ]);
+  document.getElementById("coupon-cards").innerHTML = cards.map(([l, v, s]) =>
+    `<div class="card"><div class="label">${l}</div><div class="value">${v}</div><div class="sub">${s}</div></div>`).join("");
+  new gridjs.Grid({
+    columns: ["注文", "日時", "流入（券の種類）", "コード", "商品", "売上（税抜）", "割引", "Shopify上の参照元", "訪問回数"],
+    data: (c.orders || []).map(o => [o.order, o.date, o.channel, o.code, o.items, fmtYen(o.paid_excl_tax), fmtYen(o.discount),
+      (o.shopify_source || "") + (o.utm ? "（" + o.utm + "）" : ""), o.visits ?? "–"]),
+    sort: true, style: { table: { width: "100%" } }
+  }).render(document.getElementById("couponOrders"));
+  new gridjs.Grid({
+    columns: ["種類", "配布", "コード", "使用", "状態"],
+    data: (c.issued_codes || []).map(i => [i.channel, i.title.replace(/^(コンペ協賛|紹介お礼)_/, ""), i.code, i.used ? "使用済み" : "未使用", i.status === "ACTIVE" ? "有効" : "停止"]),
+    sort: true, style: { table: { width: "100%" } }
+  }).render(document.getElementById("couponIssued"));
+}
+loadCoupons();
 
 load().catch(err => {
   document.getElementById("updated-at").textContent = "データ取得エラー: " + err.message;

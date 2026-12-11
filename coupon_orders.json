@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-12-11T20:15:53+09:00",
+  "since": "2026-10-30",
+  "rule": "割引コードの種類で流入を判定（コンペ協賛_＝コンペ協賛カード、紹介お礼_＝紹介お礼券）。Shopifyの参照元は券を見て検索・直打ちした来訪がGoogle・directに混ざるため使わない。",
+  "summary": {
+    "コンペ協賛カード": {
+      "orders": 3,
+      "paid_excl_tax": 33818,
+      "discount": 28800,
+      "issued": 8,
+      "used": 3
+    },
+    "紹介お礼券": {
+      "orders": 0,
+      "paid_excl_tax": 0,
+      "discount": 0,
+      "issued": 6,
+      "used": 0
+    }
+  },
+  "orders": [
+    {
+      "order": "#1059",
+      "date": "2026-12-11 18:54",
+      "code": "CGIZ6LZPH68J",
+      "discount_title": "コンペ協賛_IZREELコンペ_2026-11-09_配布A",
+      "channel": "コンペ協賛カード",
+      "items": "IZREEL/ウインドPO（カーキ×ブラック / L）×1",
+      "paid_incl_tax": 11300,
+      "paid_excl_tax": 10409,
+      "discount": 10000,
+      "shopify_source": "Google",
+      "utm": "",
+      "landing": "/",
+      "visits": 9
+    },
+    {
+      "order": "#1058",
+      "date": "2026-11-24 09:49",
+      "code": "CGSSLJGGUCA8",
+      "discount_title": "コンペ協賛_IZREELコンペ_2026-11-09_配布C（CGSS印字）",
+      "channel": "コンペ協賛カード",
+      "items": "IZREEL/UTヘッドカバー（ホワイト）×1 ＋ IZREEL/サルエルPT（ブラック / M）×1",
+      "paid_incl_tax": 24100,
+      "paid_excl_tax": 21909,
+      "discount": 10000,
+      "shopify_source": "Google",
+      "utm": "",
+      "landing": "/",
+      "visits": 1
+    },
+    {
+      "order": "#1056",
+      "date": "2026-11-15 21:47",
+      "code": "CGSSNWDTN9FM",
+      "discount_title": "コンペ協賛_IZREELコンペ_2026-11-09_配布B（CGSS印字）",
+      "channel": "コンペ協賛カード",
+      "items": "CitsonGolf/ニット帽（ブラック / F）×1",
+      "paid_incl_tax": 1500,
+      "paid_excl_tax": 1500,
+      "discount": 8800,
+      "shopify_source": "an unknown source",
+      "utm": "line/owned_social/rm_coupon",
+      "landing": "/",
+      "visits": 1
+    }
+  ],
+  "issued_codes": [
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_IZREELコンペ_2026-11-09_配布A",
+      "code": "CGIZ6LZPH68J",
+      "used": 1,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_IZREELコンペ_2026-11-09_配布B（CGSS印字）",
+      "code": "CGSSNWDTN9FM",
+      "used": 1,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_IZREELコンペ_2026-11-09_配布C（CGSS印字）",
+      "code": "CGSSLJGGUCA8",
+      "used": 1,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_舎舎迦コンペ_2026-11-28_3",
+      "code": "CGSSMLN4QYBC",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_舎舎迦コンペ_2026-11-28_4",
+      "code": "CGSSQVZD5USV",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_舎舎迦コンペ_2026-11-28_5",
+      "code": "CGSSAMHS546H",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_舎舎迦コンペ_2026-11-28_6（CGIZ印字）",
+      "code": "CGIZEMDJY8XV",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "コンペ協賛カード",
+      "title": "コンペ協賛_舎舎迦コンペ_2026-11-28_7（CGIZ印字）",
+      "code": "CGIZ9B27XYTZ",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "紹介お礼券",
+      "title": "紹介お礼_七戸様2枚目_2026-12-09",
+      "code": "CGRF79SZTC76",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "紹介お礼券",
+      "title": "紹介お礼_七戸様_2026-12-04",
+      "code": "CGRFUZQKEUMW",
+      "used": 0,
+      "status": "EXPIRED"
+    },
+    {
+      "channel": "紹介お礼券",
+      "title": "紹介お礼_店長声かけ1_2026-12-04",
+      "code": "CGRFDU7E6Q38",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "紹介お礼券",
+      "title": "紹介お礼_店長声かけ2_2026-12-04",
+      "code": "CGRF44PM75CX",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "紹介お礼券",
+      "title": "紹介お礼_店長声かけ3_2026-12-04",
+      "code": "CGRFXB6GQE8R",
+      "used": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "channel": "紹介お礼券",
+      "title": "紹介お礼_鹿島様_2026-12-04",
+      "code": "CGRFNXX6752N",
+      "used": 0,
+      "status": "ACTIVE"
+    }
+  ]
+}
