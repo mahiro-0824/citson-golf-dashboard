@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-11T07:09:50+09:00",
+  "generated_at": "2026-12-14T07:10:22+09:00",
   "period_label": "直近7日間（GA4/Instagram） / 今月・先月比較（Shopify・店舗） / 直近14日間（LINE）",
   "ga4": {
-    "activeUsers": 151,
-    "screenPageViews": 513,
-    "sessions": 209,
+    "activeUsers": 135,
+    "screenPageViews": 618,
+    "sessions": 213,
     "events": {
-      "view_item": 209,
-      "form_start": 59,
+      "view_item": 273,
+      "form_start": 71,
       "add_to_cart": 6,
       "begin_checkout": 1,
-      "purchase": 0
+      "purchase": 1
     },
-    "cvr_pct": 0.0,
+    "cvr_pct": 0.47,
     "channels": {
-      "Direct": 120,
-      "Organic Search": 64,
-      "Organic Social": 18,
+      "Direct": 127,
+      "Organic Search": 70,
+      "Organic Social": 8,
       "Unassigned": 6,
       "Cross-network": 1,
       "Referral": 1
     },
-    "note": "GA4 Data API（Composio google_analytics）で直近7日間を取得: 2026-12-11"
+    "note": "GA4 Data API（Composio google_analytics）で直近7日間を取得: 2026-12-14"
   },
   "shopify": {
     "current_month_label": "2026年12月",
     "previous_month_label": "2026年11月",
     "current_month": {
-      "gross_sales": 0,
-      "orders": 0,
-      "aov": 0,
+      "gross_sales": 17999,
+      "orders": 1,
+      "aov": 17999,
       "daily_sales": [
         {
           "day": 1,
@@ -94,6 +94,24 @@
         {
           "day": 11,
           "date": "2026-12-11",
+          "orders": 1,
+          "gross_sales": 17999
+        },
+        {
+          "day": 12,
+          "date": "2026-12-12",
+          "orders": 0,
+          "gross_sales": 0
+        },
+        {
+          "day": 13,
+          "date": "2026-12-13",
+          "orders": 0,
+          "gross_sales": 0
+        },
+        {
+          "day": 14,
+          "date": "2026-12-14",
           "orders": 0,
           "gross_sales": 0
         }
@@ -290,8 +308,14 @@
       "gross_sales": 0,
       "orders": 0
     },
-    "top_products": [],
-    "note": "Shopify ShopifyQL（sales / gross_sales＝値引き前）で今月・先月を集計: 2026-12-11。今月は注文なしのため top_products は空"
+    "top_products": [
+      {
+        "product_title": "IZREEL/ウインドPO-long",
+        "gross_sales": 17999,
+        "orders": 1
+      }
+    ],
+    "note": "Shopify ShopifyQL（sales / gross_sales＝値引き前）で今月・先月を集計: 2026-12-14"
   },
   "store": {
     "current_month_label": "2026年12月",
@@ -304,15 +328,15 @@
     },
     "event_current_month": 0,
     "event_previous_month": 0,
-    "ec_current_month": 0,
+    "ec_current_month": 17999,
     "ec_previous_month": 54099,
     "ec_master_current_month": 0,
     "ec_master_previous_month": 36209,
-    "grand_total_current_month": 0,
+    "grand_total_current_month": 17999,
     "grand_total_previous_month": 88099,
     "source": "店舗・イベント: Citson_マスター（Googleスプレッドシート）「月次売上サマリ」タブ／EC: Shopifyライブ集計",
-    "last_updated": "2026-12-11",
-    "note": "当月分未反映（経理待ち）: 2026-12-11。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 坂口様 クルーネックPO＋キャップ 税抜／イベントなし。出どころ：運営チャット11/30まとめ・営業報告。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
+    "last_updated": "2026-12-14",
+    "note": "当月分未反映（経理待ち）: 2026-12-14。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 坂口様 クルーネックPO＋キャップ 税抜／イベントなし。出どころ：運営チャット11/30まとめ・営業報告。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
   },
   "referrals": {
     "monthly": [
@@ -354,7 +378,7 @@
       }
     ],
     "source": "Citson_マスター（Googleスプレッドシート）「月次売上サマリ」タブ（鹿島様紹介合計・七戸様紹介合計列）",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-14",
     "note": "Citson_マスター「月次売上サマリ」より月キーでupsert"
   },
   "kgi": {
@@ -414,13 +438,34 @@
   },
   "instagram": {
     "username": "citsongolf.official",
-    "followers_count": 2212,
-    "media_count": 126,
+    "followers_count": 2211,
+    "media_count": 129,
     "recent_media": [
+      {
+        "date": "2026-12-13",
+        "type": "CAROUSEL_ALBUM",
+        "likes": 8,
+        "comments": 0,
+        "caption": "ブラックで、スタイルが決まる大人のセットアップ。クルーネック"
+      },
+      {
+        "date": "2026-12-12",
+        "type": "CAROUSEL_ALBUM",
+        "likes": 7,
+        "comments": 0,
+        "caption": "フラットか、カーブか。フラットバイザータイプと、カーブCAP"
+      },
+      {
+        "date": "2026-12-11",
+        "type": "CAROUSEL_ALBUM",
+        "likes": 6,
+        "comments": 0,
+        "caption": "上下で揃える、ウールライク。01 ベスト｜クルーネックのベス"
+      },
       {
         "date": "2026-12-09",
         "type": "CAROUSEL_ALBUM",
-        "likes": 10,
+        "likes": 15,
         "comments": 0,
         "caption": "身体を暖かく包み込むブルゾン。ブルゾンは、スイングを邪魔しな"
       },
@@ -430,30 +475,9 @@
         "likes": 13,
         "comments": 0,
         "caption": "ロイヤルの、1点。IZREELを代表する、ビッグロゴのフラッ"
-      },
-      {
-        "date": "2026-12-03",
-        "type": "VIDEO",
-        "likes": 4,
-        "comments": 0,
-        "caption": "動きやすさが、スコアを守るカギ。寒さ対策でつい厚着になりがち"
-      },
-      {
-        "date": "2026-12-02",
-        "type": "IMAGE",
-        "likes": 5,
-        "comments": 0,
-        "caption": "CitsonGolfです。2027年の福袋、ご予約受付を始め"
-      },
-      {
-        "date": "2026-11-28",
-        "type": "CAROUSEL_ALBUM",
-        "likes": 12,
-        "comments": 0,
-        "caption": "1枚で、スタイルが決まる。軽さとストレッチ性を兼ね揃えたダン"
       }
     ],
-    "note": "Instagram Graph API（Composio instagram / citsongolf.official）で取得: 2026-12-11"
+    "note": "Instagram Graph API（Composio instagram / citsongolf.official）で取得: 2026-12-14"
   },
   "line": {
     "source": "L Message（エルメ）",
