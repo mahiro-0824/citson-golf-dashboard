@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T07:09:54+09:00",
+ "generated_at": "2026-12-23T07:10:08+09:00",
  "period_label": "直近7日間（GA4/Instagram） / 今月・先月比較（Shopify・店舗） / 直近14日間（LINE）",
  "ga4": {
-  "activeUsers": 61,
-  "screenPageViews": 306,
-  "sessions": 94,
+  "activeUsers": 57,
+  "screenPageViews": 296,
+  "sessions": 84,
   "events": {
-   "view_item": 103,
+   "view_item": 90,
    "form_start": 49,
    "add_to_cart": 4,
    "begin_checkout": 0,
@@ -14,14 +14,13 @@
   },
   "cvr_pct": 0.0,
   "channels": {
-   "Direct": 53,
-   "Organic Search": 27,
-   "Organic Social": 10,
-   "Cross-network": 2,
-   "Email": 2,
-   "Unassigned": 1
+   "Direct": 42,
+   "Organic Search": 28,
+   "Organic Social": 9,
+   "Cross-network": 3,
+   "Email": 2
   },
-  "note": "GA4 Data API（Composio google_analytics）で直近7日間を取得: 2026-12-22"
+  "note": "GA4 Data API（Composio google_analytics）で直近7日間を取得: 2026-12-23"
  },
  "shopify": {
   "current_month_label": "2026年12月",
@@ -160,6 +159,12 @@
     {
      "day": 22,
      "date": "2026-12-22",
+     "orders": 0,
+     "gross_sales": 0
+    },
+    {
+     "day": 23,
+     "date": "2026-12-23",
      "orders": 0,
      "gross_sales": 0
     }
@@ -363,7 +368,7 @@
     "orders": 1
    }
   ],
-  "note": "Shopify ShopifyQL（sales / gross_sales＝値引き前）で今月・先月を集計: 2026-12-22"
+  "note": "Shopify ShopifyQL（sales / gross_sales＝値引き前）で今月・先月を集計: 2026-12-23"
  },
  "store": {
   "current_month_label": "2026年12月",
@@ -383,8 +388,8 @@
   "grand_total_current_month": 17999,
   "grand_total_previous_month": 88099,
   "source": "店舗・イベント: Citson_マスター（Googleスプレッドシート）「月次売上サマリ」タブ／EC: Shopifyライブ集計",
-  "last_updated": "2026-12-22",
-  "note": "当月分未反映（経理待ち）: 2026-12-22。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 坂口様 クルーネックPO＋キャップ 税抜／イベントなし。出どころ：運営チャット11/30まとめ・営業報告。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
+  "last_updated": "2026-12-23",
+  "note": "当月分未反映（経理待ち）: 2026-12-23。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 坂口様 クルーネックPO＋キャップ 税抜／イベントなし。出どころ：運営チャット11/30まとめ・営業報告。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
  },
  "referrals": {
   "monthly": [
@@ -426,7 +431,7 @@
    }
   ],
   "source": "Citson_マスター（Googleスプレッドシート）「月次売上サマリ」タブ（鹿島様紹介合計・七戸様紹介合計列）",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "note": "Citson_マスター「月次売上サマリ」より月キーでupsert"
  },
  "kgi": {
@@ -486,20 +491,20 @@
  },
  "instagram": {
   "username": "citsongolf.official",
-  "followers_count": 2203,
+  "followers_count": 2201,
   "media_count": 134,
   "recent_media": [
    {
     "date": "2026-12-21",
     "type": "VIDEO",
-    "likes": 4,
+    "likes": 5,
     "comments": 0,
     "caption": "小物の整理、しやすいですか？内側に仕切りがあり、小物類を整理"
    },
    {
     "date": "2026-12-20",
     "type": "CAROUSEL_ALBUM",
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "caption": "ウールのハイネックに、モードな黒を。ウール100%の美しいハ"
    },
@@ -525,7 +530,7 @@
     "caption": "最上級のダンボール素材。柔らかさと膨らみ感が違います。大胆な"
    }
   ],
-  "note": "Instagram Graph API（Composio instagram / citsongolf.official）で取得: 2026-12-22"
+  "note": "Instagram Graph API（Composio instagram / citsongolf.official）で取得: 2026-12-23"
  },
  "line": {
   "source": "L Message（エルメ）",
