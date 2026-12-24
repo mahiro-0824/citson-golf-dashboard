@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:09:41+09:00",
+ "generated_at": "2026-12-25T07:18:10+09:00",
  "period_label": "直近7日間（GA4/Instagram） / 今月・先月比較（Shopify・店舗） / 直近14日間（LINE）",
  "ga4": {
   "activeUsers": 53,
@@ -387,7 +387,7 @@
   "current_month_label": "2026年12月",
   "previous_month_label": "2026年11月",
   "current_month": {
-   "gross_sales": 0
+   "gross_sales": 219200
   },
   "previous_month": {
    "gross_sales": 34000
@@ -396,13 +396,13 @@
   "event_previous_month": 0,
   "ec_current_month": 17999,
   "ec_previous_month": 54099,
-  "ec_master_current_month": 0,
+  "ec_master_current_month": 8909,
   "ec_master_previous_month": 36209,
-  "grand_total_current_month": 17999,
+  "grand_total_current_month": 237199,
   "grand_total_previous_month": 88099,
   "source": "店舗・イベント: Citson_マスター（Googleスプレッドシート）「月次売上サマリ」タブ／EC: Shopifyライブ集計",
   "last_updated": "2026-12-25",
-  "note": "当月分未反映（経理待ち）: 2026-12-25。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 坂口様 クルーネックPO＋キャップ 税抜／イベントなし。出どころ：運営チャット11/30まとめ・営業報告。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
+  "note": "12月は営業報告ベースの途中経過（12/24時点・店頭219,200円＝12/8試着会98,000＋12/18 35,200＋12/24 86,000、税抜）。月末に確定値へ差し替え。11月はマスター「月次売上サマリ」の値（店舗34,000円＝11/29 店頭 坂口様／イベントなし。経理の11月分売上統計表が届いたら差し替え）。EC は Shopify ライブ集計値（値引き前）。"
  },
  "referrals": {
   "monthly": [
